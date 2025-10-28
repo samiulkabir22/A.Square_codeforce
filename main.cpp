@@ -1,29 +1,28 @@
-
 #include <iostream>
 using namespace std;
-
-int main(void)
+ 
+int main()
 {
     int a;
     cin >> a;
     int b[a][4];
-
+ 
     // input is okk;
     for (int i = 0; i < a; i++)
     {
-
+ 
         for (int j = 0; j < 4; j++)
         {
             cin >> b[i][j];
         }
     }
-
+ 
     for (int i = 0; i < a; i++)
     {
         int c = 1;
         for (int j = 0; j < 4; j++)
         {
-            if (j == 4)
+            if (j == 3)
             {
                 break;
             }
@@ -36,14 +35,15 @@ int main(void)
                 break;
             }
         }
-
+ 
         if (c == 4)
         {
             cout << "YES" << endl;
         }
         else
         {
-            cout << "No" << endl;
+            cout << "NO" << endl;
         }
     }
+    return 0;
 }
